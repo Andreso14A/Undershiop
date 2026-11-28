@@ -34,7 +34,7 @@ body {
     transition: background-color 0.3s, color 0.3s;
 }
 
-/* Estilos de la barra de navegación */
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -150,7 +150,7 @@ button {
     gap: 20px;
 }
 
-/* Tarjeta individual de producto */
+
 .tarjeta {
     background-color: var(--bg-tarjeta);
     border: 1px solid var(--borde);
@@ -222,7 +222,7 @@ button {
     color: var(--texto-principal);
 }
 
-/* Estilos del Modal (Carrito) */
+
 .modal {
     position: fixed;
     top: 0;
@@ -236,7 +236,6 @@ button {
     z-index: 200;
 }
 
-/* Clase auxiliar para ocultar elementos */
 .oculto {
     display: none !important;
 }

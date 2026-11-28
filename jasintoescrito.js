@@ -1,4 +1,4 @@
-// 1. BASE DE DATOS DE PRODUCTOS (1 vinilo + 1 ropa + 1 accesorio por banda = 15 productos)
+
 const productos = [
     // --- PANCHIKO ---
     {
@@ -131,10 +131,9 @@ const productos = [
     }
 ];
 
-// Variable para guardar lo que el usuario va agregando al carrito
+
 let carrito = [];
 
-// 2. REFERENCIAS A ELEMENTOS DEL DOM (HTML)
 const gridProductos = document.getElementById("grid-productos");
 const botonesFiltro = document.querySelectorAll(".btn-filtro");
 const contadorCarrito = document.getElementById("contador-carrito");
@@ -166,7 +165,6 @@ function renderizarProductos(lista) {
     });
 }
 
-// 4. LÓGICA DE FILTRADO POR CATEGORÍA
 botonesFiltro.forEach(boton => {
     boton.addEventListener("click", () => {
         botonesFiltro.forEach(btn => btn.classList.remove("activo"));
@@ -256,7 +254,7 @@ document.getElementById("btn-comprar").addEventListener("click", () => {
     modalCarrito.classList.add("oculto");
 });
 
-// Cambio de tema oscuro / claro
+
 const btnTema = document.getElementById("btn-tema");
 btnTema.addEventListener("click", () => {
     document.body.classList.toggle("tema-claro");
@@ -268,7 +266,6 @@ btnTema.addEventListener("click", () => {
     }
 });
 
-// Formulario de contacto
 document.getElementById("form-contacto").addEventListener("submit", (e) => {
     e.preventDefault();
     const nombre = document.getElementById("nombre").value;
