@@ -1,6 +1,5 @@
 
 const productos = [
-    // --- PANCHIKO ---
     {
         id: 1,
         nombre: "Vinilo D>E>A>T>H>M>E>T>A>L",
@@ -26,7 +25,6 @@ const productos = [
         imagen: "https://imgs.search.brave.com/e3OB-ixQb3NV_wTofdQO_lvlRBvzMfpOfh6NhOo45Ac/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzE5LzQ1/LzNhLzE5NDUzYWMy/OWEwM2I5NmIwZGQ1/MmU0N2Q2Y2Q5NDZi/LmpwZw"
     },
 
-    // --- DEFTONES ---
     {
         id: 4,
         nombre: "Vinilo Around the Fur",
@@ -52,7 +50,6 @@ const productos = [
         imagen: "https://imgs.search.brave.com/uY3eHaBK4eUoUqLOeIIK18YNU4eaMqN621Xe7E3XUdQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9mYmku/Y3VsdHMzZC5jb20v/dXBsb2FkZXJzLzI1/MTk0NTAyL2lsbHVz/dHJhdGlvbi1maWxl/L2QyMmIwNjM0LTU3/ZDMtNDZjMS1iZTdk/LTE1ZTZmYWFkZmM1/Yi9kZWZ0b25lc193/aGl0ZV9wb255X2tl/eWNoYWluLmpwZw"
     },
 
-    // --- SYSTEM OF A DOWN ---
     {
         id: 7,
         nombre: "Vinilo Toxicity (Edición Negra)",
@@ -78,7 +75,6 @@ const productos = [
         imagen: "https://imgs.search.brave.com/veMzlVJz8vESZcXAWP0YDQd5eYRfMtcIj7kyFNuJHbY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdG9y/ZS5zeXN0ZW1vZmFk/b3duLmNvbS9jZG4v/c2hvcC9maWxlcy8y/NlNPQUQ0NDlfQS5w/bmc_dj0xNzg4Mzcx/NDgyJndpZHRoPTUz/Mw"
     },
 
-    // --- VACATIONS ---
     {
         id: 10,
         nombre: "Vinilo Forever in Bloom",
@@ -104,7 +100,6 @@ const productos = [
         imagen: "https://imgs.search.brave.com/GdggTsjTq6a4veSV-zRuCV32dD-j4Ytqr5UijsQhYJw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL2lt/YWdlcy9nL2s4QUFB/ZVN3NWFocXY0cGov/cy1sNTAwLmpwZw"
     },
 
-    // --- MEPHISTOFELES ---
     {
         id: 13,
         nombre: "Vinilo whore",
@@ -142,9 +137,8 @@ const totalCarrito = document.getElementById("total-carrito");
 const modalCarrito = document.getElementById("modal-carrito");
 const notificacion = document.getElementById("notificacion");
 
-// 3. FUNCIÓN PARA MOSTRAR PRODUCTOS EN PANTALLA
 function renderizarProductos(lista) {
-    gridProductos.innerHTML = ""; // Limpiamos el contenedor antes de dibujar
+    gridProductos.innerHTML = ""; 
 
     lista.forEach(producto => {
         const tarjeta = document.createElement("div");
@@ -181,7 +175,6 @@ botonesFiltro.forEach(boton => {
     });
 });
 
-// 5. FUNCIONES DEL CARRITO DE COMPRAS
 function agregarAlCarrito(idProducto) {
     const productoEncontrado = productos.find(p => p.id === idProducto);
     carrito.push(productoEncontrado);
@@ -225,7 +218,6 @@ function actualizarCarrito() {
     totalCarrito.textContent = sumaTotal;
 }
 
-// Notificación flotante
 function mostrarNotificacion(texto) {
     notificacion.textContent = texto;
     notificacion.classList.remove("oculto");
@@ -234,7 +226,6 @@ function mostrarNotificacion(texto) {
     }, 2500);
 }
 
-// 6. EVENTOS DE BOTONES
 document.getElementById("btn-abrir-carrito").addEventListener("click", () => {
     modalCarrito.classList.remove("oculto");
 });
@@ -273,12 +264,10 @@ document.getElementById("form-contacto").addEventListener("submit", (e) => {
     e.target.reset();
 });
 
-// 7. CONTADOR DE VISITAS CON LOCALSTORAGE
 let visitas = localStorage.getItem("visitas_tienda") || 0;
 visitas++;
 localStorage.setItem("visitas_tienda", visitas);
 document.getElementById("contador-visitas").textContent = visitas;
 
-// Mezclamos los 15 productos aleatoriamente al cargar la página
 const productosAleatorios = [...productos].sort(() => Math.random() - 0.5);
 renderizarProductos(productosAleatorios);
