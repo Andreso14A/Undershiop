@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Noise Store | Merch & Vinilos</title>
+    <!-- Conectamos nuestra hoja de estilos -->
+    <link rel="stylesheet" href="cesitomas.css">
+</head>
+<body>
+
+    <!-- Barra de navegación superior -->
+    <header class="navbar">
+        <div class="logo-contenedor">
+            <h1>UNDERSHIOP</h1>
+            <span>Vinilos y Merch</span>
+        </div>
+
+        <nav class="menu">
+            <a href="#catalogo">Catálogo</a>
+            <a href="#contacto">Contacto</a>
+            <!-- Botón para alternar entre modo claro y oscuro -->
+            <button id="btn-tema" class="btn-secundario">Modo Claro</button>
+            <!-- Botón que abre el panel del carrito -->
+            <button id="btn-abrir-carrito" class="btn-primario">
+                Carrito (<span id="contador-carrito">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Sección de bienvenida (Hero) -->
+    <section class="hero">
+        <h2>Musica under y no tan under</h2>
+        <p>Vinilos, playeras y accesorios</p>
+        <p>Mas bandas pronto...</p>
+    </section>
+
+    <!-- Sección principal del catálogo -->
+    <main id="catalogo" class="contenedor-principal">
+        
+        <!-- Botones para filtrar por categoría -->
+        <div class="filtros">
+            <button class="btn-filtro activo" data-categoria="Todos">Todos</button>
+            <button class="btn-filtro" data-categoria="Vinilos">Vinilos</button>
+            <button class="btn-filtro" data-categoria="Ropa">Ropa</button>
+            <button class="btn-filtro" data-categoria="Accesorios">Accesorios</button>
+        </div>
+
+        <!-- Cuadrícula de productos: se llena automáticamente usando JavaScript -->
+        <div id="grid-productos" class="grid-productos"></div>
+    </main>
+
+    <!-- Sección de contacto -->
+    <section id="contacto" class="seccion-contacto">
+        <h3>¿Buscas algún disco en especial? Escríbenos</h3>
+        <form id="form-contacto" class="formulario">
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <input type="email" id="correo" placeholder="Tu correo electrónico" required>
+            <textarea id="mensaje" rows="4" placeholder="Ej. ¿Cuándo resurtirán el vinilo de Panchiko?" required></textarea>
+            <button type="submit" class="btn-primario">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <!-- Ventana emergente (Modal) del Carrito de Compras -->
+    <div id="modal-carrito" class="modal oculto">
+        <div class="modal-contenido">
+            <div class="modal-header">
+                <h3>Tu Carrito</h3>
+                <button id="btn-cerrar-carrito" class="btn-cerrar">X</button>
+            </div>
+            
+            <!-- Lista de productos agregados -->
+            <div id="lista-carrito" class="lista-carrito">
+                <p>Tu carrito está vacío.</p>
+            </div>
+
+            <div class="modal-footer">
+                <p class="total-texto">Total: $<span id="total-carrito">0</span> MXN</p>
+                <button id="btn-comprar" class="btn-primario">Finalizar compra</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificación flotante (Toast) cuando agregas algo -->
+    <div id="notificacion" class="notificacion oculto">Producto agregado al carrito</div>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <p>Static Noise Store © 2026 • Instagram • TikTok • Spotify</p>
+        <p>Visitas en esta sesión: <span id="contador-visitas">1</span></p>
+    </footer>
+
+    <!-- Conectamos el archivo de lógica al final del body para que cargue después del HTML -->
+    <script src="jasintoescrito.js"></script>
+</body>
+</html>
