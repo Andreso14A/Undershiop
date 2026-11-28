@@ -1,15 +1,13 @@
-/* Variables de color para facilitar el cambio de tema */
 :root {
     --bg-principal: #121212;
     --bg-tarjeta: #1e1e1e;
     --texto-principal: #f4f4f4;
     --texto-secundario: #aaaaaa;
-    --color-acento: #9d4edd; /* Morado alternativo */
+    --color-acento: #9d4edd; 
     --color-acento-hover: #7b2cbf;
     --borde: #333333;
 }
 
-/* Clase que se activa con JS cuando el usuario presiona "Modo Claro" */
 body.tema-claro {
     --bg-principal: #f5f5f5;
     --bg-tarjeta: #ffffff;
@@ -19,8 +17,6 @@ body.tema-claro {
     --color-acento-hover: #4b0082;
     --borde: #dddddd;
 }
-
-/* Reseteo básico de márgenes */
 * {
     margin: 0;
     padding: 0;
@@ -73,7 +69,7 @@ body {
     color: var(--color-acento);
 }
 
-/* Botones generales */
+
 button {
     cursor: pointer;
     border: none;
@@ -98,7 +94,7 @@ button {
     border: 1px solid var(--borde);
 }
 
-/* Sección Hero */
+
 .hero {
     text-align: center;
     padding: 50px 20px;
@@ -116,7 +112,6 @@ button {
     margin: 0 auto;
 }
 
-/* Contenedor principal y botones de filtro */
 .contenedor-principal {
     max-width: 1100px;
     margin: 30px auto;
@@ -143,7 +138,6 @@ button {
     border-color: var(--color-acento);
 }
 
-/* Cuadrícula responsiva para los productos */
 .grid-productos {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -193,7 +187,6 @@ button {
     width: 100%;
 }
 
-/* Sección de contacto */
 .seccion-contacto {
     max-width: 500px;
     margin: 60px auto;
@@ -290,7 +283,6 @@ button {
     font-size: 1.1rem;
 }
 
-/* Notificación flotante */
 .notificacion {
     position: fixed;
     bottom: 20px;
@@ -303,7 +295,6 @@ button {
     z-index: 300;
 }
 
-/* Footer */
 .footer {
     text-align: center;
     padding: 25px;
